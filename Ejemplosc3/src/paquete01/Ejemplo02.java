@@ -24,6 +24,15 @@ public class Ejemplo02 {
         System.out.printf("Valor en la posición [0][2]\n", arreglo1[0][2]);
        
         arreglo1[0][2] = 1000;
+        arreglo1[0] [3] = 100;
+        arreglo1[1] [0] = 57;
+        arreglo1[1] [1] = 65;
+        arreglo1[1] [2] = 67;
+        arreglo1[1] [3] = 54;
+        arreglo1[2] [0] = 23;
+        arreglo1[2] [1] = 657;
+        arreglo1 [2] [2] =753;
+        arreglo1 [2] [3] = 333;
         
                
         for (int fila = 0; fila < arreglo1.length; fila++) {
