@@ -16,24 +16,27 @@ public class Ejemplo062 {
      */
     public static void main(String[] args) {
         // Creación de arreglo bidimensionales
-        
+
         int[][] arreglo1 = {{10, 41, 40}, {1, 2, 3}};
         /*
         10      41      40
         1       2       3
-        */
+         */
         int suma = 0;
         int valor;
         for (int fila = 0; fila < arreglo1.length; fila++) {
             for (int col = 0; col < arreglo1[fila].length; col++) {
                 valor = arreglo1[fila][col];
-                if ((fila+col)%2 == 0){
+                if ((fila + col) % 2 == 0) {
+                    /* estamos verificando que la suma del indice de la fila y 
+                    la columna no tenga residuo al dividirse para dos, es decir,
+                    que sea par*/
                     suma = suma + valor;
                 }
-                
+
             }
         }
         System.out.printf("Suma de valores del arreglo: %d\n", suma);
     }
-    
+
 }
